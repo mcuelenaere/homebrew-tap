@@ -1,6 +1,6 @@
 cask "regi" do
-  version "0.1.0"
-  sha256 "ff90d0b0c4607ffdf9d4434409411e91102b41bcea04747954aaa5af458f06bb"
+  version "0.2.0"
+  sha256 "beaa13e51de100b191215d007a76da93816480dcfc5f0c070a0c6f8cd006af27"
 
   url "https://github.com/mcuelenaere/regi/releases/download/v#{version}/Regi.dmg"
   name "Regi"
